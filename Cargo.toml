@@ -1,0 +1,9 @@
+[package]
+name = "copy-cur-path"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clipboard = "0.5.0"
+commander = "0.1.5"
+common-context-menu-reg = { path = "../common-context-menu-reg"}
